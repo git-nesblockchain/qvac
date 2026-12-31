@@ -24,9 +24,9 @@ path = "src/tetherto/qvac_sdk/_generated/sdk_version.py"
 pattern = 'SDK_VERSION = "(?P<version>[^"]+)"'
 
 [project.optional-dependencies]
-gen = ["datamodel-code-generator==0.68.0", "black==26.5.1", "ruff==0.15.21"]
+gen = ["datamodel-code-generator==0.81.0", "black==26.10.1", "ruff==0.15.21"]
 dev = [
-  "pytest==9.1.1",
+  "pytest==9.2.0",
   "pytest-asyncio==1.4.0",
   "ruff==0.15.21",
   "mypy==2.3.0",
