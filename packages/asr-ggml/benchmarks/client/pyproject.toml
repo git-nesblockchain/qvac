@@ -13,7 +13,7 @@ pyyaml = ">=6.0.2,<7.0.0"
 pydantic = ">=2.11.4,<3.0.0"
 httpx = ">=0.28.1,<0.29.0"
 certifi = ">=2026.10.19"
-datasets = ">=3.6.0,<4.0.0"
+datasets = ">=3.6.0,<6.0.0"
 huggingface-hub = {extras = ["hf-xet"], version = ">=0.32.0,<0.33.0"}
 soundfile = ">=0.13.1,<0.14.0"
 librosa = ">=0.11.0,<0.12.0"
@@ -27,7 +27,7 @@ datacollective = "^0.1.0"
 boto3 = "^1.28.0"
 
 [tool.poetry.group.dev.dependencies]
-pytest = "^8.3.5"
+pytest = ">=8.3.5,<10.0.0"
 
 [build-system]
 requires = ["poetry-core>=2.0.0,<3.0.0"]
